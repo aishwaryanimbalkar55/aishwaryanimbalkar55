@@ -1,11 +1,11 @@
 # Hi there, I'm Aishwarya Nimbalkar! 👋
 
-A passionate BCA Graduate combining coding fundamentals with digital design to create impactful solutions.
+A passionate MCA Student. BCA Graduate combining coding fundamentals with digital design to create impactful solutions.
 
 ---
 
 ### 💻 About Me
-- 🎓 **Education:** BCA Graduate from **Rani Channama University**
+- 🎓 **Education:** Pursuing MCA at **KLS Gogte Institute of Technology(GIT)**,affiliated with **VTU**
 - 📍 **Location:** Belgaum, Karnataka, India
 - 🚀 **Goal:** Seeking internship opportunities to expand my tech skills and contribute creatively to projects.
 
